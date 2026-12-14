@@ -30,11 +30,11 @@ The project supports data-driven decision-making through profitability analysis,
 
 ## Data Model
 
-**Architecture:** Fact Constellation (Galaxy Schema) with Snowflake extensions.
+**Architecture:**  Star schema with Snowflake extensions.
 
 The dimensional model follows star schema principles, integrating multiple fact tables through shared dimensions and incorporating normalized dimension relationships to support cross-functional analysis.
 
-![Power BI Data Model](documentation/data-model.png)
+!(documentation/data-model.png)
 
 ### Main Tables
 
