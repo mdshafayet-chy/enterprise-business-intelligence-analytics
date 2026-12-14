@@ -91,4 +91,4 @@ enterprise-business-intelligence-analytics/
 
 ## Attribution
 
-Completed as part of the Codebasics Data Analytics Bootcamp, with independently customised report design and visual presentation.
+Completed as part of the Codebasics Data Analytics Bootcamp capstone project.
