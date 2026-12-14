@@ -34,7 +34,7 @@ The project supports data-driven decision-making through profitability analysis,
 
 The dimensional model follows star schema principles, integrating multiple fact tables through shared dimensions and incorporating normalized dimension relationships to support cross-functional analysis.
 
-!(documentation/data-model.png)
+![Data Model](documentation/data-model.png)
 
 ### Main Tables
 
